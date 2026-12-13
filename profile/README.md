@@ -78,16 +78,6 @@ npx xql studio
 
 ---
 
-### Repositories & Ecosystem
-
-| Repository | Description |
-|---|---|
-| [**`xansql/xansql`**](https://github.com/xansql/xansql) | Public hub with documentation, full-stack & backend [**examples**](https://github.com/xansql/xansql/tree/main/examples), release notes, and issue tracker |
-| [**`xansql/website`**](https://github.com/xansql/website) | Official documentation site ([xansql.devnax.com](https://xansql.devnax.com)) |
-| **Framework Integrations** | Ready-to-run examples for **Next.js**, **Xanix**, **React + Vite**, **Hono**, **Bun**, **Elysia**, **Express**, **Fastify**, **NestJS**, **SvelteKit**, **Nuxt 3**, **Remix**, and **Astro** |
-
----
-
 <div align="center">
   Built by <a href="https://devnax.com">Devnax</a> • <a href="https://xansql.devnax.com/docs/introduction">Read the Docs</a>
 </div>
